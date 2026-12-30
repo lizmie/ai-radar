@@ -1,0 +1,59 @@
+name: 更新并发布 AI 工具雷达
+
+on:
+  schedule:
+    - cron: '23 7 * * *'
+      timezone: "Asia/Shanghai"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: ai-radar-pages
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: 抓取并校验六类工具
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/update.py
+      - name: 检查页面文件、数据一致性和失败保护
+        run: |
+          python3 -B scripts/test_update.py
+          for file in site/*.js; do node --check "$file"; done
+      - name: 保存快照和网页数据
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- archive/*.json site/data.js
+          git commit -m "更新雷达数据 $(date -u +%FT%TZ)"
+          git push origin HEAD:"$GITHUB_REF"
+      - name: 打包本次更新后的网页
+        uses: actions/upload-pages-artifact@v5.0.1
+        with:
+          path: site
+
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - name: 发布同一份网页
+        id: publish
+        uses: actions/deploy-pages@v5.0.1
