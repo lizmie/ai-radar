@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 640 100" shape-rendering="crispEdges">
+  <defs>
+    <linearGradient id="dusk" x2="0" y2="1">
+      <stop stop-color="#34231f"/><stop offset=".38" stop-color="#402822"/>
+      <stop offset=".7" stop-color="#6d3827"/><stop offset="1" stop-color="#ec8841"/>
+    </linearGradient>
+    <linearGradient id="fade">
+      <stop stop-color="#34231f"/><stop offset=".43" stop-color="#34231f" stop-opacity="0"/>
+      <stop offset=".75" stop-color="#34231f" stop-opacity="0"/><stop offset="1" stop-color="#34231f"/>
+    </linearGradient>
+    <path id="spark" d="M0 -3h1v2h1v1h2v1H2v1H1v2H0V2h-1V1h-2V0h2v-1h1Z"/>
+    <path id="pine" d="M0 0h1v4h1v2h1v2H2v1h1v2h1v2H2v1h1v1h1v2h1v2H2v1h2v1h1v2h1v2H1v4H0v-4h-5v-2h1v-2h1v-1h2v-1h-3v-2h1v-2h1v-1h1v-1h-2v-2h1V9h1V8h-1V6h1V4h1Z"/>
+    <g id="forest">
+      <use xlink:href="#pine" transform="translate(0 9) scale(.6)"/>
+      <use xlink:href="#pine" transform="translate(6 4) scale(.85)"/>
+      <use xlink:href="#pine" transform="translate(11 13) scale(.5)"/>
+      <use xlink:href="#pine" transform="translate(15 6) scale(.8)"/>
+      <use xlink:href="#pine" transform="translate(22 0)"/>
+      <use xlink:href="#pine" transform="translate(29 9) scale(.6)"/>
+      <use xlink:href="#pine" transform="translate(34 11) scale(.55)"/>
+    </g>
+    <g id="stars">
+      <path fill="#cf8550" d="M4 14h1v1H4zM22 34h1v1h-1zM48 4h1v1h-1zM67 31h1v1h-1zM95 19h1v1h-1zM84 7h1v1h-1zM108 37h1v1h-1zM116 9h1v1h-1zM29 62h1v1h-1zM6 51h1v1H6zM51 44h1v1h-1zM84 58h1v1h-1z"/>
+      <path fill="#ffd18c" d="M19 8h1v1h-1zM37 23h1v1h-1zM61 13h1v2h-1zM62 14h1v1h-1zM78 42h1v1h-1zM96 50h1v1h-1zM10 44h2v1h-2zM57 55h1v1h-1z"/>
+    </g>
+  </defs>
+  <path fill="url(#dusk)" d="M0 0h640v100H0z"/>
+  <use xlink:href="#stars" x="83" y="4"/><use xlink:href="#stars" x="210" y="-2"/>
+  <use xlink:href="#stars" x="329" y="1"/><use xlink:href="#stars" x="456" y="-4"/>
+  <g fill="#ffca7b">
+    <use xlink:href="#spark" x="225" y="36"/><use xlink:href="#spark" x="351" y="21"/>
+    <use xlink:href="#spark" transform="translate(147 22) scale(.8)"/>
+    <use xlink:href="#spark" transform="translate(387 39) scale(.6)"/>
+    <use xlink:href="#spark" transform="translate(198 11) scale(.55)"/>
+    <use xlink:href="#spark" transform="translate(161 58) scale(.55)"/>
+    <use xlink:href="#spark" transform="translate(243 62) scale(.65)"/>
+    <use xlink:href="#spark" transform="translate(429 12) scale(.85)"/>
+  </g>
+  <!-- 远处的流星和暮云 -->
+  <path fill="#a25d37" d="M168 40h5v-2h5v-2h5v-2h5v-2h5v1h-4v2h-5v2h-5v2h-5v2h-6zM402 28h4v-2h5v-2h4v1h-3v2h-5v2h-5z"/>
+  <path fill="#ffad5b" d="M166 40h7v-2h5v1h-4v2h-5v2h-4v-2h1zM398 29h4v-1h4v1h-3v1h-5z"/>
+  <path fill="#fff0a1" d="M165 41h3v2h-3z"/>
+  <path fill="#82402a" d="M80 68h49v-3h12v-4h15v-3h19v3h6v3h18v3h10v2H80zM337 54h23v-2h10v-4h14v-2h17v3h12v4h28v3H337zM201 59h7v-2h9v-2h10v3h7v2h-33z"/>
+  <path fill="#ae522b" d="M105 71h59v-2h19v-2h7v2h16v2h20v2H105zM234 63h22v-3h10v-2h9v5h10v3h-51zM325 65h20v-2h9v-2h15v1h13v3h18v2h-75zM373 56h19v1h-19zM152 64h22v1h-22z"/>
+  <path fill="#d97035" d="M143 78h40v-3h21v-2h17v1h15v2h25v3h-118zM339 71h15v-2h16v-1h15v3h23v2h-69zM213 65h18v1h-18zM236 69h12v1h-12zM346 58h10v1h-10z"/>
+  <!-- 多层山脊 -->
+  <path fill="#a14c2d" d="M70 85h70v-2h10v-2h14v-3h8v-2h7v-3h9v2h5v3h5v2h7v3h13v-3h7v-2h6v-3h6v-2h8v-2h6v-3h6v-2h8v3h6v3h8v4h14v5h6v6h49v-6h12v-3h5v-3h7v-2h4v-3h8v-3h8v-3h10v-2h6v-2h9v4h6v3h5v2h10v4h8v3h15v6h40v17H70z"/>
+  <path fill="#773821" d="M64 88h51v-6h21v-4h12v-3h10v4h8v3h8v2h11v3h16v-3h9v-2h8v-1h8v2h9v3h9v-3h7v-3h10v-4h8v-1h7v-2h6v3h7v2h7v2h12v4h15v-4h10v-2h13v-2h11v2h12v2h11v-3h11v-2h7v-2h8v-3h12v-3h11v-2h9v-3h9v2h9v4h10v3h8v3h8v2h12v26H64z"/>
+  <path fill="#50291e" d="M86 90h48v-4h16v-2h9v-2h11v4h8v2h14v3h15v-2h7v-1h11v2h10v2h17v-3h7v-2h6v-2h9v-2h12v2h20v-1h16v2h10v1h16v3h18v-3h9v-2h5v-3h12v-3h7v-5h8v-3h12v-2h22v3h22v23H86z"/>
+  <g fill="#50291e">
+    <use xlink:href="#forest" transform="translate(151 72) scale(.52)"/>
+    <use xlink:href="#forest" transform="translate(213 79) scale(.45)"/>
+    <use xlink:href="#forest" transform="translate(381 64) scale(.7)"/>
+    <use xlink:href="#forest" transform="translate(410 50) scale(.92)"/>
+  </g>
+  <!-- 雷达站 -->
+  <g transform="translate(255 4) scale(.94)">
+    <path fill="#291b19" d="M47 94v-5h4v-6h3v-7h3V65h13v11h3v7h3v6h4v5z"/>
+    <path fill="#af5130" d="M53 89v-5h3v-6h3v-9h9v10h2v5h3v5z"/>
+    <path fill="#ffb55e" d="M53 89v-5h3v-6h3v-7h3v9h-2v5h-2v4z"/>
+    <path fill="#5e2d24" d="M63 82h6v2h-6zM61 86h11v2H61z"/>
+    <!-- 反射面及背部 -->
+    <path fill="#2c1c1a" d="M16 62h2v-6h3v-6h4v-6h5v-6h6v-5h6v-5h6v-4h7v-4h7v-3h11v2h3v6h2v17h-2v8h-3v6h-4v6h-5v5h-6v3h-7v2H38v-1h-8v-2h-8v-2h-6z"/>
+    <path fill="#f58b41" d="M19 63 74 21v5h2v16h-2v8h-3v6h-4v5h-5v5h-5v3h-7v2H38v-1h-8v-2h-8z"/>
+    <path fill="#a7492b" d="M25 66h17v2h10v-2h6v-3h5v-5h5v-6h3v-6h3v-8h2v5h-2v8h-3v5h-4v5h-5v5h-5v3h-7v2H38v-1h-8v-2h-5z"/>
+    <path fill="#ffd080" d="M25 65h9v-2h8v-4h9v-5h6v-6h6v-6h5v-6h4v-8h3v8h-2v6h-3v6h-4v4h-4v4h-5v3h-5v3h-6v2h-6v2H25z"/>
+    <path fill="#ffe09a" d="M18 62h2v-6h3v-5h4v-6h5v-6h5v-5h6v-5h6v-4h7v-4h7v-2h9v2h2v7h-2v5h-3v5h-4v5h-5v5h-5v4h-5v4h-6v4h-6v3h-6v2h-5v2h-8v-2h-1z"/>
+    <path fill="#a54929" d="M22 60h2v-5h3v-4h4v-5h4v-5h5v-5h6v-4h5v-4h6v-3h6v-2h7v5h-2v5h-4v5h-4v4h-4v4h-5v5h-6v4h-5v3h-6v3h-6v2h-6z"/>
+    <path fill="#693023" d="M22 60h2v-5h3v-4h4v-5h4v-5h5v-5h6v-4h5v-4h6v-3h6v-2h7v2h-4v2h-7v3h-5v3h-6v5h-6v4h-5v5h-4v5h-4v5h-3v4h-4z"/>
+    <path fill="#e46c30" d="M31 59h4v-4h6v-4h5v-5h6v-5h4v-4h4v-5h4v-4h4v5h-4v5h-4v4h-4v4h-5v5h-6v4h-5v3h-6v3h-4z"/>
+    <!-- 焦点支架 -->
+    <path d="M21 61 26 24 68 23M26 24 47 45" stroke="#38221d" stroke-width="3" fill="none"/>
+    <path d="M20 61 25 23 68 22M25 23 46 44" stroke="#ffcd7a" stroke-width="1.5" fill="none"/>
+    <path fill="#301f1b" d="M18 20h3v-3h5v3h3v3h2v4h-3v3h-5v-3h-3v-3h-2z"/>
+    <path fill="#ff8a35" d="M20 21h2v-2h3v2h2v2h2v3h-2v2h-3v-2h-2v-2h-2z"/>
+    <path fill="#fff1ae" d="M20 21h2v-2h3v2h-2v2h-3z"/>
+    <path fill="#2c1c1a" d="M57 62h3v-3h8v3h3v8h-3v3h-8v-3h-3z"/>
+    <path fill="#ef8339" d="M59 63h2v-2h6v2h2v6h-2v2h-6v-2h-2z"/>
+    <path fill="#633325" d="M62 64h4v4h-4z"/>
+    <!-- 电波 -->
+    <path fill="#ffaf54" d="M11 24v-5h2v-4h3v-3h4v-2h5v2h-4v2h-4v3h-2v3h-2v4zM3 24v-6h2v-5h3V9h4V6h5V4h7v2h-6v2h-5v3h-3v3H7v5H5v5z"/>
+    <path fill="#ff8037" d="M-5 24v-7h2v-6h3V7h3V4h4V2h4v2H8v2H5v3H2v4h-3v5h-2v6z"/>
+    <path fill="#291b19" d="M39 96v-5h4v-3h39v2h5v7zM83 92V79h5v-3h12v3h6v14zM94 78V58h1v20zM91 64h7v1h-7z"/>
+    <path fill="#fd8939" d="M93 57h3v3h-3zM84 79h20v1H84zM86 83h3v3h-3zM91 83h3v3h-3zM99 83h4v8h-4zM44 91h26v1H44z"/>
+    <path fill="#ffe083" d="M86 83h2v2h-2zM91 83h2v2h-2zM94 57h1v1h-1z"/>
+  </g>
+  <g fill="#2a1c19">
+    <path d="M32 96h100v-2h31v-3h20v-2h15v-2h13v3h14v3h16v2h14v-2h14v-2h9v-1h9v-1h18v1h15v-1h22v-1h7v2h10v3h11v1h19v-2h9v-4h6v-1h9v-2h8v-3h12v-2h10v-3h11v2h24v5h25v5h25v20H32z"/>
+    <use xlink:href="#forest" transform="translate(175 74) scale(.69)"/>
+    <use xlink:href="#forest" transform="translate(201 68) scale(.92)"/>
+    <use xlink:href="#pine" transform="translate(256 83) scale(.45)"/>
+    <use xlink:href="#forest" transform="translate(366 80) scale(.54)"/>
+    <use xlink:href="#forest" transform="translate(388 61) scale(1.08)"/>
+    <use xlink:href="#forest" transform="translate(418 41) scale(1.52)"/>
+    <use xlink:href="#forest" transform="translate(458 56) scale(1.2)"/>
+  </g>
+  <path fill="url(#fade)" d="M0 0h640v100H0z"/>
+</svg>
