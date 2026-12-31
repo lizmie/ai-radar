@@ -1,5 +1,5 @@
 const radarData = {
-  "updatedAt": "2026-12-31T11:40:37+08:00",
+  "updatedAt": "2026-12-31T11:45:48+08:00",
   "tools": [
     {
       "id": 519577891,
@@ -7,7 +7,7 @@ const radarData = {
       "category": "image",
       "description": "🆙 Upscayl - #1 Free and Open Source AI Image Upscaler for Linux, MacOS and Windows.",
       "stars": 55317,
-      "delta": 1,
+      "delta": 0,
       "new": false,
       "updated": "2026-12-28",
       "license": "AGPL-3.0"
@@ -72,8 +72,8 @@ const radarData = {
       "repo": "openai/whisper",
       "category": "speech",
       "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
-      "stars": 117046,
-      "delta": 0,
+      "stars": 117047,
+      "delta": 1,
       "new": false,
       "updated": "2026-09-01",
       "license": "MIT"
@@ -94,8 +94,8 @@ const radarData = {
       "repo": "cjpais/Handy",
       "category": "speech",
       "description": "A free, open source, and extensible speech-to-text application that works completely offline.",
-      "stars": 44405,
-      "delta": 0,
+      "stars": 44406,
+      "delta": 1,
       "new": false,
       "updated": "2026-12-22",
       "license": "MIT"
@@ -138,8 +138,8 @@ const radarData = {
       "repo": "heygen-com/hyperframes",
       "category": "video",
       "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
-      "stars": 117146,
-      "delta": 2,
+      "stars": 117151,
+      "delta": 5,
       "new": false,
       "updated": "2026-12-31",
       "license": "Apache-2.0"
@@ -149,7 +149,7 @@ const radarData = {
       "repo": "nexu-io/openmotion",
       "category": "video",
       "description": "The open-source Claude Motion \u0026 CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude Code, Codex, DSH, and WorkBuddy.",
-      "stars": 21809,
+      "stars": 21810,
       "delta": 1,
       "new": false,
       "updated": "2026-12-31",
@@ -171,8 +171,8 @@ const radarData = {
       "repo": "mutonby/openshorts",
       "category": "video",
       "description": "Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the cloud with GPU speed from $12/mo. MCP server and API for AI agents.",
-      "stars": 11007,
-      "delta": 0,
+      "stars": 11008,
+      "delta": 1,
       "new": false,
       "updated": "2026-12-31",
       "license": "MIT"
@@ -282,7 +282,7 @@ const radarData = {
       "category": "local",
       "description": "LLM inference in C/C++",
       "stars": 141356,
-      "delta": 1,
+      "delta": 0,
       "new": false,
       "updated": "2026-12-31",
       "license": "MIT"
@@ -292,7 +292,7 @@ const radarData = {
       "repo": "unslothai/unsloth",
       "category": "local",
       "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
-      "stars": 86053,
+      "stars": 86054,
       "delta": 1,
       "new": false,
       "updated": "2026-12-31",
@@ -336,8 +336,8 @@ const radarData = {
       "repo": "anomalyco/opencode",
       "category": "code",
       "description": "The open source coding agent.",
-      "stars": 238067,
-      "delta": 2,
+      "stars": 238068,
+      "delta": 1,
       "new": false,
       "updated": "2026-12-31",
       "license": "MIT"
@@ -347,7 +347,7 @@ const radarData = {
       "repo": "openai/codex",
       "category": "code",
       "description": "Coding agent that runs in your terminal",
-      "stars": 140755,
+      "stars": 140756,
       "delta": 1,
       "new": false,
       "updated": "2026-12-29",
@@ -358,8 +358,8 @@ const radarData = {
       "repo": "earendil-works/pi",
       "category": "code",
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-      "stars": 130759,
-      "delta": 0,
+      "stars": 130761,
+      "delta": 2,
       "new": false,
       "updated": "2026-12-31",
       "license": "MIT"
@@ -380,8 +380,8 @@ const radarData = {
       "repo": "can1357/oh-my-pi",
       "category": "code",
       "description": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs.",
-      "stars": 42272,
-      "delta": 1,
+      "stars": 42274,
+      "delta": 2,
       "new": false,
       "updated": "2026-12-31",
       "license": "MIT"
