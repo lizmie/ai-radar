@@ -1,15 +1,15 @@
 const radarData = {
-  "updatedAt": "2027-01-01T11:52:14+08:00",
+  "updatedAt": "2027-01-02T11:34:13+08:00",
   "tools": [
     {
       "id": 519577891,
       "repo": "upscayl/upscayl",
       "category": "image",
       "description": "🆙 Upscayl - #1 Free and Open Source AI Image Upscaler for Linux, MacOS and Windows.",
-      "stars": 55381,
-      "delta": 64,
+      "stars": 55440,
+      "delta": 59,
       "new": false,
-      "updated": "2026-12-28",
+      "updated": "2027-01-01",
       "license": "AGPL-3.0"
     },
     {
@@ -17,8 +17,8 @@ const radarData = {
       "repo": "danielgatis/rembg",
       "category": "image",
       "description": "Rembg is a tool to remove images background",
-      "stars": 26513,
-      "delta": 10,
+      "stars": 26539,
+      "delta": 26,
       "new": false,
       "updated": "2026-12-31",
       "license": "MIT"
@@ -40,7 +40,7 @@ const radarData = {
       "category": "image",
       "description": "Remove backgrounds from images directly in the browser environment with ease and no additional costs or privacy concerns. Explore an interactive demo.",
       "stars": 7417,
-      "delta": 2,
+      "delta": 0,
       "new": false,
       "updated": "2026-12-04",
       "license": "AGPL-3.0"
@@ -51,7 +51,7 @@ const radarData = {
       "category": "image",
       "description": "GPT Image Playground — 支持 GPT Image、Gemini（Nano Banana）、Grok 和 Seedream 的图片生成与编辑工具，提供 Web 与 Windows 端，支持自定义供应商、画板标注、遮罩编辑与 Agent 多轮对话，本地存储。 | AI image generation \u0026 editing for Web \u0026 Windows — custom APIs, canvas/mask editing, Agent mode \u0026 local storage.",
       "stars": 4309,
-      "delta": 2,
+      "delta": 0,
       "new": false,
       "updated": "2026-12-30",
       "license": "MIT"
@@ -61,8 +61,8 @@ const radarData = {
       "repo": "yossdotpro/removerized",
       "category": "image",
       "description": "AI Image Toolkit that runs fully in your browser — free, private, and offline-first.",
-      "stars": 1638,
-      "delta": 0,
+      "stars": 1637,
+      "delta": -1,
       "new": false,
       "updated": "2026-10-06",
       "license": "GPL-3.0"
@@ -72,8 +72,8 @@ const radarData = {
       "repo": "openai/whisper",
       "category": "speech",
       "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
-      "stars": 117161,
-      "delta": 114,
+      "stars": 117300,
+      "delta": 139,
       "new": false,
       "updated": "2026-09-01",
       "license": "MIT"
@@ -83,8 +83,8 @@ const radarData = {
       "repo": "ggml-org/whisper.cpp",
       "category": "speech",
       "description": "Port of OpenAI's Whisper model in C/C++",
-      "stars": 56640,
-      "delta": 35,
+      "stars": 56669,
+      "delta": 29,
       "new": false,
       "updated": "2026-12-11",
       "license": "MIT"
@@ -94,8 +94,8 @@ const radarData = {
       "repo": "cjpais/Handy",
       "category": "speech",
       "description": "A free, open source, and extensible speech-to-text application that works completely offline.",
-      "stars": 44479,
-      "delta": 73,
+      "stars": 44569,
+      "delta": 90,
       "new": false,
       "updated": "2026-12-22",
       "license": "MIT"
@@ -105,8 +105,8 @@ const radarData = {
       "repo": "Zackriya-Solutions/meetily",
       "category": "speech",
       "description": "Privacy-first AI meeting note taker for Windows, macOS and Linux. Free, open source (MIT). On-device Whisper/Parakeet transcription and speaker diarization, no meeting bot. Open-source alternative to Granola, Otter and Fireflies. https://meetily.ai",
-      "stars": 33894,
-      "delta": 19,
+      "stars": 33917,
+      "delta": 23,
       "new": false,
       "updated": "2026-12-30",
       "license": "MIT"
@@ -116,8 +116,8 @@ const radarData = {
       "repo": "SYSTRAN/faster-whisper",
       "category": "speech",
       "description": "Faster Whisper transcription with CTranslate2",
-      "stars": 27993,
-      "delta": 23,
+      "stars": 28017,
+      "delta": 24,
       "new": false,
       "updated": "2026-12-21",
       "license": "MIT"
@@ -127,8 +127,8 @@ const radarData = {
       "repo": "m-bain/whisperX",
       "category": "speech",
       "description": "WhisperX:  Automatic Speech Recognition with Word-level Timestamps (\u0026 Diarization)",
-      "stars": 27319,
-      "delta": 18,
+      "stars": 27349,
+      "delta": 30,
       "new": false,
       "updated": "2026-12-25",
       "license": "BSD-2-Clause"
@@ -138,10 +138,10 @@ const radarData = {
       "repo": "heygen-com/hyperframes",
       "category": "video",
       "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
-      "stars": 117685,
-      "delta": 534,
+      "stars": 118301,
+      "delta": 616,
       "new": false,
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "license": "Apache-2.0"
     },
     {
@@ -149,10 +149,10 @@ const radarData = {
       "repo": "nexu-io/openmotion",
       "category": "video",
       "description": "The open-source Claude Motion \u0026 CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude Code, Codex, DSH, and WorkBuddy.",
-      "stars": 21882,
-      "delta": 72,
+      "stars": 21964,
+      "delta": 82,
       "new": false,
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "license": "Apache-2.0"
     },
     {
@@ -160,8 +160,8 @@ const radarData = {
       "repo": "krillinai/OpenCreator",
       "category": "video",
       "description": "Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source AI workspace for creators, powered by Codex. Video downloader, video translation, create videos, images, audios, and edits with Agents in one place. For your Social Media like YouTube, TikTok, Instagram, etc.",
-      "stars": 15252,
-      "delta": 7,
+      "stars": 15257,
+      "delta": 5,
       "new": false,
       "updated": "2027-01-01",
       "license": "Apache-2.0"
@@ -171,10 +171,10 @@ const radarData = {
       "repo": "mutonby/openshorts",
       "category": "video",
       "description": "Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the cloud with GPU speed from $12/mo. MCP server and API for AI agents.",
-      "stars": 11028,
-      "delta": 20,
+      "stars": 11056,
+      "delta": 28,
       "new": false,
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "license": "MIT"
     },
     {
@@ -182,8 +182,8 @@ const radarData = {
       "repo": "Anil-matcha/AI-Youtube-Shorts-Generator",
       "category": "video",
       "description": "Open-source alternative to Opus Clip, Vidyo.ai, Klap \u0026 SubMagic. Turn long-form YouTube videos into viral 9:16 shorts using LLM highlight detection, Whisper transcription, and auto vertical cropping — free, no watermarks, no per-clip credits.",
-      "stars": 6920,
-      "delta": 6,
+      "stars": 6928,
+      "delta": 8,
       "new": false,
       "updated": "2026-12-18",
       "license": "MIT"
@@ -193,10 +193,10 @@ const radarData = {
       "repo": "modelscope/FunClip",
       "category": "video",
       "description": "FunASR-powered video transcription, subtitle generation, and LLM-assisted clipping tool with a local Gradio UI.",
-      "stars": 6754,
-      "delta": 4,
+      "stars": 6760,
+      "delta": 6,
       "new": false,
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "license": "MIT"
     },
     {
@@ -204,8 +204,8 @@ const radarData = {
       "repo": "AppFlowy-IO/AppFlowy",
       "category": "notes",
       "description": "Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.",
-      "stars": 81141,
-      "delta": 30,
+      "stars": 81169,
+      "delta": 28,
       "new": false,
       "updated": "2026-12-23",
       "license": "AGPL-3.0"
@@ -215,10 +215,10 @@ const radarData = {
       "repo": "siyuan-note/siyuan",
       "category": "notes",
       "description": "An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作",
-      "stars": 47933,
-      "delta": 17,
+      "stars": 47939,
+      "delta": 6,
       "new": false,
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "license": "AGPL-3.0"
     },
     {
@@ -226,8 +226,8 @@ const radarData = {
       "repo": "lfnovo/open-notebook",
       "category": "notes",
       "description": "An Open Source implementation of Notebook LM with more flexibility and features",
-      "stars": 43483,
-      "delta": 31,
+      "stars": 43511,
+      "delta": 28,
       "new": false,
       "updated": "2026-12-29",
       "license": "MIT"
@@ -237,8 +237,8 @@ const radarData = {
       "repo": "AgriciDaniel/claude-obsidian",
       "category": "notes",
       "description": "Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and Claude reads, links, and files it into one connected knowledge graph of plain Markdown you own. AI note-taking, personal knowledge management (PKM), and an open-source Notion alternative. Based on Karpathy's LLM Wiki pattern.",
-      "stars": 17430,
-      "delta": 12,
+      "stars": 17444,
+      "delta": 14,
       "new": false,
       "updated": "2026-12-24",
       "license": "MIT"
@@ -248,8 +248,8 @@ const radarData = {
       "repo": "codexu/note-gen",
       "category": "notes",
       "description": "Capture first. Organize later. A local-first Markdown app that turns scattered records into clear notes with AI.",
-      "stars": 13186,
-      "delta": 0,
+      "stars": 13187,
+      "delta": 1,
       "new": false,
       "updated": "2026-12-28",
       "license": "GPL-3.0"
@@ -259,10 +259,10 @@ const radarData = {
       "repo": "inkeep/openknowledge",
       "category": "notes",
       "description": "Beautiful, AI-native markdown IDE and LLM wiki",
-      "stars": 5075,
+      "stars": 5078,
       "delta": 3,
       "new": false,
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "license": "GPL-3.0"
     },
     {
@@ -270,10 +270,10 @@ const radarData = {
       "repo": "ollama/ollama",
       "category": "local",
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "stars": 192075,
-      "delta": 79,
+      "stars": 192171,
+      "delta": 96,
       "new": false,
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "license": "MIT"
     },
     {
@@ -281,10 +281,10 @@ const radarData = {
       "repo": "ggml-org/llama.cpp",
       "category": "local",
       "description": "LLM inference in C/C++",
-      "stars": 141460,
-      "delta": 104,
+      "stars": 141598,
+      "delta": 138,
       "new": false,
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "license": "MIT"
     },
     {
@@ -292,10 +292,10 @@ const radarData = {
       "repo": "unslothai/unsloth",
       "category": "local",
       "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
-      "stars": 86279,
-      "delta": 225,
+      "stars": 86642,
+      "delta": 363,
       "new": false,
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "license": "Apache-2.0"
     },
     {
@@ -303,10 +303,10 @@ const radarData = {
       "repo": "mudler/LocalAI",
       "category": "local",
       "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
-      "stars": 51256,
-      "delta": 10,
+      "stars": 51271,
+      "delta": 15,
       "new": false,
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "license": "MIT"
     },
     {
@@ -314,8 +314,8 @@ const radarData = {
       "repo": "qualcomm/GenieX",
       "category": "local",
       "description": "Run frontier LLMs and VLMs locally on Qualcomm devices across NPU, GPU, and CPU with a few lines of code",
-      "stars": 8664,
-      "delta": 6,
+      "stars": 8665,
+      "delta": 1,
       "new": false,
       "updated": "2026-12-30",
       "license": "BSD-3-Clause"
@@ -325,8 +325,8 @@ const radarData = {
       "repo": "leejet/stable-diffusion.cpp",
       "category": "local",
       "description": "Fast diffusion model inference in pure C/C++, on any GPU, even with 4 GB VRAM or less. SD, FLUX, Wan, Qwen-Image, Z-Image, MiniMax-H3 and more.",
-      "stars": 8584,
-      "delta": 14,
+      "stars": 8599,
+      "delta": 15,
       "new": false,
       "updated": "2026-12-28",
       "license": "MIT"
@@ -336,10 +336,10 @@ const radarData = {
       "repo": "anomalyco/opencode",
       "category": "code",
       "description": "The open source coding agent.",
-      "stars": 238386,
-      "delta": 318,
+      "stars": 238733,
+      "delta": 347,
       "new": false,
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "license": "MIT"
     },
     {
@@ -347,8 +347,8 @@ const radarData = {
       "repo": "openai/codex",
       "category": "code",
       "description": "Coding agent that runs in your terminal",
-      "stars": 140882,
-      "delta": 126,
+      "stars": 141012,
+      "delta": 130,
       "new": false,
       "updated": "2026-12-29",
       "license": "Apache-2.0"
@@ -358,10 +358,10 @@ const radarData = {
       "repo": "earendil-works/pi",
       "category": "code",
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-      "stars": 130935,
-      "delta": 174,
+      "stars": 131106,
+      "delta": 171,
       "new": false,
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "license": "MIT"
     },
     {
@@ -369,7 +369,7 @@ const radarData = {
       "repo": "cline/cline",
       "category": "code",
       "description": "Autonomous coding agent as an SDK, IDE extension, or CLI assistant.",
-      "stars": 72475,
+      "stars": 72491,
       "delta": 16,
       "new": false,
       "updated": "2026-12-31",
@@ -380,10 +380,10 @@ const radarData = {
       "repo": "can1357/oh-my-pi",
       "category": "code",
       "description": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs.",
-      "stars": 42328,
-      "delta": 54,
+      "stars": 42378,
+      "delta": 50,
       "new": false,
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "license": "MIT"
     },
     {
@@ -391,10 +391,10 @@ const radarData = {
       "repo": "QwenLM/qwen-code",
       "category": "code",
       "description": "Open-source AI coding agent for terminal, IDE, desktop, browser \u0026 chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) \u0026 SDK.",
-      "stars": 31741,
-      "delta": 19,
+      "stars": 31770,
+      "delta": 29,
       "new": false,
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "license": "Apache-2.0"
     }
   ]
